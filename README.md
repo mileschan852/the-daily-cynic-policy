@@ -1,6 +1,6 @@
 # The Daily Cynic: Privacy Policy
 
-Public, shareable privacy policy for **The Daily Cynic**, an automated news digest published to a Telegram channel, a Tumblr blog, and the Facebook Page [The Daily Cynic](https://www.facebook.com/thedailycynics).
+Public, shareable privacy policy for **The Daily Cynic**, an automated news digest published to a Telegram channel, a Tumblr blog, and the Facebook Page [The Daily Cynic](https://www.facebook.com/TheDailyCynics).
 
 ## Live URL
 
@@ -11,6 +11,7 @@ Use that URL wherever a privacy policy link is required, for example the **Priva
 ## Contents
 
 - `index.html` - the policy itself (no build step, served directly by GitHub Pages).
+- `.github/workflows/pages.yml` - deploys the page to GitHub Pages on push to `main`.
 
 ## Summary
 
